@@ -1,0 +1,178 @@
+@import url('https://fonts.googleapis.com/css2?family=Tektur:wght@400..900&display=swap');
+body{
+    background-image: url(../IMAGENS/vecteezy_dark-backdrop-with-spotlights-background-vector-illustration_8440579.jpg);
+}
+nav{
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(10px);
+    padding: 0.5rem;
+    position: fixed;
+    width:80%;
+    left:50%;
+    transform: translateX(-50%);
+    top:2rem;
+    border-radius: 30px;
+    border: 1px solid rgba(255,255,255, 0.5);
+    box-shadow: 0 6px 6px rgba(0,0,0,0.5);
+}
+nav ul li{
+    display: inline-block;
+    font-family: "Tektur", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 650px;
+    font-style: normal;
+    font-variation-settings:"wdth" 100;
+}
+nav ul li a{
+    color: white;
+    padding: 20px;
+    position: relative;
+    text-decoration: none;
+}
+nav ul li a:after{
+    content: '';
+    width: 0;
+    height: 2px;
+    background-color: aqua;
+    position: absolute;
+    left:12px;
+    top:40px;
+    transition:0.9s;
+}
+nav ul li a:hover:after{
+    width: 74%;
+}
+.container-all{
+    font-family: "Tektur", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 650px;
+    font-style: normal;
+    font-variation-settings:"wdth" 100;
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(10px);
+    padding: 3px;
+    position: fixed;
+    width: 60%;
+    left:50%;
+    transform: translateX(-50%);
+    top:15rem;
+    border-radius: 30px;
+    border: 1px solid rgba(255,255,255, 0.5);
+    box-shadow: 0 6px 6px rgba(0,0,0,0.5);
+}
+
+.titulo {
+    color: cyan;
+    margin: 100px 0px 0px;
+    font-size: 80px;
+    text-align: center;
+    font-weight: 300;
+    font-style: normal;
+}
+
+.container {
+    width: 870px;
+    margin: 0 auto;
+    font-weight: 400;
+    font-style: normal;
+    text-align: left;
+}
+
+#form-add-todo {
+    display: flex;
+    gap: 0.5rem;
+    margin: 30px 0px 0px;
+    font-weight: 400;
+    font-style: normal;
+    
+}
+
+.texto {
+    width: 500px;
+}
+.texto input {
+    flex: 3;
+    border: 1px solid black;
+    height: 2rem;
+    padding: 0 0.5rem;
+
+    font-weight: 400;
+    font-style: normal;
+    
+}
+
+.button {
+    margin: 0 15px;
+    background-color: cyan;
+}
+
+.task-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.task-section {
+    margin-bottom: 30px;
+}
+
+#todo-section1 {
+    background-color: cyan; 
+}
+#todo-section2 {
+    background-color: cyan; 
+}
+#todo-section3 {
+    background-color: cyan; 
+}
+
+#delete-completed {
+    background-color: cyan;
+    color: black;
+    border: groove black;
+    padding: 0px 15px 30px 20px;
+    font-size: 20px;
+    cursor: pointer;
+    margin-left: 500px;
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+h2{
+    color: aqua;
+    text-align: center;
+}
+
+
+.task-section ul {
+    width: 250px;
+    height: 250px;
+    border: 2px solid #004cff;
+    border-radius: 20px;
+    padding: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: justify;
+    overflow-y:auto;
+}
+.task-item {
+    list-style: none;
+    background-color: #f2f2f2;
+    padding: 8px;
+    margin-bottom: 5px;
+    border-radius: 8px;
+    cursor: grab;
+    transition: transform 0.2s;
+}
+
+.task-item:active {
+    cursor: grabbing;
+    transform: scale(1.05);
+}
+
+.invisible {
+    opacity: 0.3;
+}

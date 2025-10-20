@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="pt-br">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+        <title>TO DO LIST</title>
+        <script src="https://cdn.tailwindcss.com"></script>
+        <style>
+            body {
+                background-image: url('../IMAGENS/vecteezy_dark-backdrop-with-spotlights-background-vector-illustration_8440579.jpg');
+                background-size: cover;
+                background-repeat: no-repeat;
+                background-position: center;
+                background-attachment: fixed;
+            }
+        </style>
+    </head>
+    <body class="bg-gray-900">
+        <div class="bg-black bg-opacity-80 min-h-screen">
+            <img src="../IMAGENS/etelg.png" class="mx-auto w-48 my-4">
+            
+            <nav class="bg-gray-800 sticky top-0 shadow-md mb-8">
+                <ul class="flex justify-center space-x-8 p-4 md:space-x-12">
+                    <li><a href="./home.html" class="text-white hover:text-blue-400 font-semibold transition-colors duration-200">Home</a></li>
+                    <li><a href="./sobre.html" class="text-white hover:text-blue-400 font-semibold transition-colors duration-200">Sobre</a></li>
+                    <li><a href="./todolist.html" class="text-white hover:text-blue-400 font-semibold transition-colors duration-200">To Do List</a></li>
+                    <li><a href="./despertador.html" class="text-white hover:text-blue-400 font-semibold transition-colors duration-200">Despertador</a></li>
+                </ul>
+            </nav>
+
+            <div class="max-w-4xl mx-auto px-4">
+                <h1 class="text-4xl font-bold text-center mb-8 text-white bg-gradient-to-r from-blue-400 to-blue-600 bg-clip-text text-transparent">TO DO LIST</h1>
+                
+                <div class="bg-gray-800 rounded-xl p-6 shadow-xl mb-8">
+                    <form id="form-add-todo" class="space-y-4">
+                        <input type="text" name="task" class="w-full bg-gray-700 text-white rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all">
+                        <div class="flex justify-center gap-4">
+                            <button type="button" onclick="tarefaComum()" class="px-6 py-2 bg-gray-600 hover:bg-gray-700 text-white rounded-lg transition-all duration-200 hover:-translate-y-1">
+                                Comum
+                            </button>
+                            <button type="button" onclick="tarefaImportante()" class="px-6 py-2 bg-blue-600 hover:bg-blue-700 text-white rounded-lg transition-all duration-200 hover:-translate-y-1">
+                                Importante
+                            </button>
+                            <button type="button" onclick="tarefaUrgente()" class="px-6 py-2 bg-red-600 hover:bg-red-700 text-white rounded-lg transition-all duration-200 hover:-translate-y-1">
+                                Urgente
+                            </button>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Update the grid sections to include drag and drop zones -->
+                <div class="grid md:grid-cols-3 gap-6">
+                    <div class="bg-gray-800 rounded-xl p-4 shadow-xl" 
+                         ondragover="allowDrop(event)" 
+                         ondrop="drop(event, 'todo-section1')">
+                        <h2 class="text-xl font-semibold text-gray-300 mb-4 text-center">Comum</h2>
+                        <ul id="todo-section1" class="space-y-2 min-h-[200px]"></ul>
+                    </div>
+
+                    <div class="bg-gray-800 rounded-xl p-4 shadow-xl" 
+                         ondragover="allowDrop(event)" 
+                         ondrop="drop(event, 'todo-section2')">
+                        <h2 class="text-xl font-semibold text-blue-400 mb-4 text-center">Importante</h2>
+                        <ul id="todo-section2" class="space-y-2 min-h-[200px]"></ul>
+                    </div>
+
+                    <div class="bg-gray-800 rounded-xl p-4 shadow-xl" 
+                         ondragover="allowDrop(event)" 
+                         ondrop="drop(event, 'todo-section3')">
+                        <h2 class="text-xl font-semibold text-red-400 mb-4 text-center">Urgente</h2>
+                        <ul id="todo-section3" class="space-y-2 min-h-[200px]"></ul>
+                    </div>
+                </div>
+
+                <div class="text-center mt-8">
+                    <button type="button" id="delete-completed" onclick="deletarTarefasConcluidas()" 
+                        class="px-8 py-3 bg-green-600 hover:bg-green-700 text-white rounded-lg transition-all duration-200 hover:-translate-y-1 font-semibold">
+                        Concluir Tarefas
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+        <script src="../js/todolist.js" defer></script>
+    </body>
+</html>

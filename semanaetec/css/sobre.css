@@ -1,0 +1,66 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Tektur:wght@400..900&display=swap');
+body{
+    background-image: url(../IMAGENS/vecteezy_dark-backdrop-with-spotlights-background-vector-illustration_8440579.jpg);
+}
+nav{
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(10px);
+    padding: 0.5rem;
+    position: fixed;
+    width:80%;
+    left:50%;
+    transform: translateX(-50%);
+    top:2rem;
+    border-radius: 30px;
+    border: 1px solid rgba(255,255,255, 0.5);
+    box-shadow: 0 6px 6px rgba(0,0,0,0.5);
+}
+nav ul li{
+    display: inline-block;
+    font-family: "Tektur", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 650px;
+    font-style: normal;
+    font-variation-settings:"wdth" 100;
+}
+nav ul li a{
+    color: white;
+    padding: 20px;
+    position: relative;
+    text-decoration: none;
+}
+nav ul li a:after{
+    content: '';
+    width:0;
+    height: 2px;
+    background-color: aqua;
+    position: absolute;
+    left:12px;
+    top:40px;
+    transition:0.9s;
+}
+nav ul li a:hover:after{
+    width: 74%;
+}
+.txt{
+ margin-left: 120px;
+ margin-top: 30px;
+ color:aqua;
+ display: inline-block;
+ font-family: "Tektur", sans-serif;
+ font-optical-sizing: auto;
+ font-weight: 750px;
+ font-style: normal;
+ font-variation-settings:"wdth" 100;
+ 
+}
+.str{
+    font-size: 25px;
+
+}
+.para{
+    font-size:20px;
+    text-align: justify;
+    padding: 50px 150px 10px 0px;
+}

@@ -1,0 +1,176 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Tektur:wght@400..900&display=swap');
+body{
+    background-image: url(../IMAGENS/vecteezy_dark-backdrop-with-spotlights-background-vector-illustration_8440579.jpg);
+}
+nav{
+
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(10px);
+    padding: 0.5rem;
+    position: fixed;
+    width:80%;
+    left:50%;
+    transform: translateX(-50%);
+    top:2rem;
+    border-radius: 30px;
+    border: 1px solid rgba(255,255,255, 0.5);
+    box-shadow: 0 6px 6px rgba(0,0,0,0.5);
+}
+nav ul li{
+    display: inline-block;
+    font-family: "Tektur", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 650px;
+    font-style: normal;
+    font-variation-settings:"wdth" 100;
+}
+nav ul li a{
+    color: white;
+    padding: 20px;
+    position: relative;
+    text-decoration: none;
+}
+nav ul li a:after{
+    content: '';
+    width:0;
+    height: 2px;
+    background-color: aqua;
+    position: absolute;
+    left:12px;
+    top:40px;
+    transition:0.9s;
+}
+nav ul li a:hover:after{
+    width: 74%;
+}
+header {
+    background-color: cyan;
+    color: black;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.05);
+    flex: 1;
+    max-width: 600px;
+    margin-left: 650px;
+    font-family: "Tektur", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 650px;
+    font-style: normal;
+    font-variation-settings:"wdth" 100;
+  }
+  p{
+    font-size: 20px;
+    font-family: "Tektur", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 650px;
+    font-style: normal;
+    font-variation-settings:"wdth" 100;
+  }
+  
+  main {
+    padding: 2rem 1rem;
+  }
+  
+  .hero {
+    text-align: center;
+    margin-bottom: 3rem;
+    color: white;
+    font-family: "Tektur", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 650px;
+    font-style: normal;
+    font-variation-settings:"wdth" 100;
+  }
+  
+  .hero h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    font-family: "Tektur", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 650px;
+    font-style: normal;
+    font-variation-settings:"wdth" 100;
+    font-size: 1.5rem;  
+    font-size: 1rem;
+  }
+  
+  .hero .btn {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 0.75rem 1.5rem;
+    background-color: cyan;
+    color: black;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background 0.3s ease;
+    font-family: "Tektur", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 650px;
+    font-style: normal;
+    font-variation-settings:"wdth" 100;
+    padding: 0.6rem 1.2rem;
+  }
+  
+  .hero .btn:hover {
+    background-color: cyan;
+    padding: 10px;
+  }
+  
+  .features {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 2rem;
+    font-family: "Tektur", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 650px;
+    font-style: normal;
+    font-variation-settings:"wdth" 100;
+    flex-direction: column;
+    align-items: center;
+  }
+  .proj{
+    background: cyan;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.05);
+    flex: 1;
+    min-width: 250px;
+    text-align: center;
+    font-family: "Tektur", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 650px;
+    font-style: normal;
+    font-variation-settings:"wdth" 100;
+    width: 90%;
+    margin-left: 100px;
+  }
+  .feature {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.05);
+    flex: 1;
+    min-width: 250px;
+    text-align: center;
+    font-family: "Tektur", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 650px;
+    font-style: normal;
+    font-variation-settings:"wdth" 100;
+    width: 90%;
+  }
+  
+  footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: #ddd;
+    color: #555;
+    margin-top: 13rem;
+    font-family: "Tektur", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 650px;
+    font-style: normal;
+    font-variation-settings:"wdth" 100; 
+  }
